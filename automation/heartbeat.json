@@ -1,0 +1,31 @@
+{
+  "serviceName": "TaskFlow",
+  "timestamp": "2024-10-27T10:30:00Z",
+  "status": "healthy",
+  "version": "1.2.3",
+  "uptimeSeconds": 3600,
+  "cpuUsagePercent": 15.5,
+  "memoryUsageMB": 512,
+  "activeTasks": 10,
+  "queueLength": 5,
+  "lastDeployment": "2024-10-26T18:00:00Z",
+  "dependencies": {
+    "database": {
+      "status": "healthy",
+      "responseTimeMs": 25
+    },
+    "cache": {
+      "status": "degraded",
+      "responseTimeMs": 200,
+      "details": "High latency detected"
+    },
+    "messageQueue": {
+      "status": "healthy",
+      "queueSize": 1000
+    }
+  },
+  "customMetrics": {
+    "processedRequestsPerMinute": 120,
+    "errorRatePercent": 0.01
+  }
+}
